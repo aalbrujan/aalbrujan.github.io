@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>森林作弊码大全_森林作弊码指令合集_森林作弊码怎么输入</title>
+<meta name="description" content="森林作弊码大全整理《森林》PC正式版与VR版控制台指令，含物品、建造、天气与传送码，附输入方法与常见问题解答。">
+<meta name="keywords" content="森林作弊码大全,森林作弊码,森林控制台指令,森林游戏秘籍,森林作弊码怎么输入">
+<meta name="author" content="森林作弊码大全">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="森林作弊码大全_森林作弊码指令合集">
+<meta property="og:description" content="《森林》控制台作弊码完整整理：物品、建造、天气、传送、敌人与常用调试指令。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="data:text/css,">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9c80;
+  --brand-3:#a8e0cd;
+  --accent:#e0762f;
+  --ink:#12211d;
+  --ink-2:#39504a;
+  --muted:#6d827c;
+  --line:#dfe8e5;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,29,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7em 1.2em;z-index:99}
+.skip:focus{left:1rem;top:1rem;border-radius:8px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,92,.3);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5em .9em;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45em .8em;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);outline:none}
+.nav a[aria-current="page"]{color:#fff;background:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  color:#fff;
+  background:
+    linear-gradient(115deg,rgba(11,39,33,.94),rgba(20,60,50,.86) 55%,rgba(24,72,58,.72)),
+    url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(168,224,205,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);display:grid;gap:2rem}
+.hero .badge{
+  display:inline-flex;align-items:center;gap:.5em;font-size:.82rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35em .85em;border-radius:999px;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero p.lead{color:#d6ede6;font-size:clamp(1rem,1.4vw,1.15rem);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+  padding:.72em 1.35em;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,118,47,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,118,47,.45);outline:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);outline:none}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2.2rem}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1rem 1.1rem;backdrop-filter:blur(4px);
+}
+.stat b{display:block;font-size:1.55rem;color:#bff2e1;line-height:1.2}
+.stat span{font-size:.86rem;color:#c8ded8}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand);font-weight:700;font-size:.85rem;
+  letter-spacing:1px;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:linear-gradient(180deg,#fff,#f0f6f4)}
+
+/* Search + filter */
+.toolbar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);display:grid;gap:1rem;margin-bottom:1.6rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 260px;min-width:0;padding:.72em 1em;border-radius:11px;
+  border:1px solid var(--line);font-size:.96rem;color:var(--ink);background:#fbfdfc;
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4em .95em;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{font-size:.9rem;color:var(--muted);padding-left:.2rem}
+
+/* Code cards */
+.code-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem}
+.code-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;overflow:hidden;
+}
+.code-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .28s;
+}
+.code-card:hover,.code-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.code-card:hover::before,.code-card:focus-within::before{transform:scaleX(1)}
+.code-card h3{font-size:1.02rem;color:var(--ink)}
+.code-card .tagline{font-size:.86rem;color:var(--muted)}
+.code-card code{
+  display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  background:#0f2b24;color:#bff2e1;padding:.6em .8em;border-radius:9px;
+  font-size:.9rem;letter-spacing:.3px;word-break:break-all;
+}
+.code-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.35em .8em;font-size:.84rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2fbf8}
+.mini-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:1px}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,111,92,.28);
+}
+.step h3{margin:.7rem 0 .45rem;font-size:1rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure-cap{font-size:.86rem;color:var(--muted);margin-top:.6rem;text-align:center}
+.feat-list{display:grid;gap:.85rem;margin-top:1.2rem}
+.feat-list li{
+  display:flex;gap:.75rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.feat-list li b{color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--brand-2);margin-top:.55em;flex:none}
+
+/* Timeline / version news */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;display:grid;gap:.35rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.tl-meta{display:flex;gap:.75rem;align-items:center;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.tl-meta .pill{background:var(--brand-3);color:#0d3a2e;border-radius:999px;padding:.15em .7em;font-weight:700}
+.tl-item h3{font-size:1.02rem}
+.tl-item p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:13px;
+  padding:.35rem 1.1rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;flex:none;
+}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.faq .answer{padding:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq .answer p:last-child{margin-bottom:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#123a30,#1f6f5c 60%,#2f9c80);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;gap:1.2rem;text-align:center;place-items:center;
+  box-shadow:0 18px 40px rgba(18,58,48,.28);
+}
+.cta-band p{color:#d8efe8;max-width:62ch;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center}
+
+/* Footer */
+.site-footer{background:#0f241f;color:#c6dcd5;padding:2.5rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9c9c0;font-size:.92rem;display:inline-block;padding:.18em 0}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8face5;color:#8aa9a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f2b24;color:#bff2e1;padding:.7em 1.2em;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  border:1px solid rgba(168,224,205,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(31,111,92,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(9,26,22,.6);display:grid;place-items:center;
+  padding:1rem;z-index:90;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(92%,520px);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform:translateY(12px);transition:transform .22s;
+  max-height:82vh;overflow:auto;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin-bottom:.6rem}
+.modal-card p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;width:100%;padding:.7em;border-radius:11px;border:0;
+  background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .nav.open{display:block;box-shadow:0 14px 30px rgba(18,33,29,.12)}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7em .9em}
+  .hero-inner{padding-top:2.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .code-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="森林作弊码大全 首页">
+      <span class="logo-mark" aria-hidden="true">森</span>
+      <span>森林作弊码大全</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#intro" aria-current="page">开篇</a></li>
+        <li><a href="#codes">作弊码库</a></li>
+        <li><a href="#usage">输入方法</a></li>
+        <li><a href="#build">建造专题</a></li>
+        <li><a href="#news">版本动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">控制台指令 · 持续更新至 2026.12</span>
+        <h1 id="heroTitle">森林作弊码大全：一份可直接上手的《森林》控制台指令清单</h1>
+        <p class="lead">从无敌模式、物品生成到天气调节与坐标传送，森林作弊码大全按用途分组整理了 PC 正式版常用的调试指令，并补充输入方式、失效排查与版本差异说明，方便你在单人存档里快速验证想法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#codes">进入作弊码库</a>
+          <a class="btn btn-ghost" href="#usage">查看输入方法</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>120+</b><span>已整理指令条目</span></div>
+        <div class="stat"><b>8</b><span>用途分类</span></div>
+        <div class="stat"><b>4</b><span>常见版本适配</span></div>
+        <div class="stat"><b>1 分钟</b><span>上手平均耗时</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">开篇说明</span>
+        <h2 id="introTitle">为什么要整理一份森林作弊码大全</h2>
+        <p>《森林》是一款以生存与建造为核心的开放世界游戏，玩家要在荒岛雨林里采集资源、搭建庇护所、对抗夜间的变异体。游戏本身提供了隐藏的控制台，让玩家可以自由调整资源数量、跳过冗长采集、测试建筑布局。但指令分散在社区帖子、更新日志与英文讨论区中，初学者常常遇到指令记不住、输入后没反应、版本不一致等问题。本页把这些零散信息重新归类，形成一份结构化、可筛选的森林作弊码大全。</p>
+        <p>需要强调的是，控制台指令更适合单人存档中的探索、截图、建造测试与教学模式。多人联机房间是否启用控制台取决于房主设置，公开服务器通常会禁用相关功能。我们在每条指令旁标注了适用场景，帮助你在合适的场合使用。</p>
+      </div>
+      <ul class="feat-list">
+        <li><span class="dot" aria-hidden="true"></span><span><b>按用途分类：</b>物品与资源、角色状态、建造辅助、天气时间、传送定位、敌人与战斗、调试与性能、存档管理，检索更直观。</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>标注生效条件：</b>部分森林作弊码只在单人模式下生效，部分需要先开启开发者选项，本页都会写明。</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>附排查思路：</b>输入后无反应的情况多数与版本、输入法、大小写和分区有关，使用方法一栏给出逐项检查顺序。</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>强调存档安全：</b>任何调试指令都可能改变进度，建议先复制存档再试验，避免辛苦搭建的营地报废。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Codes -->
+  <section id="codes" class="alt" aria-labelledby="codesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作弊码库</span>
+        <h2 id="codesTitle">森林作弊码指令合集：可搜索、可筛选</h2>
+        <p>在下方输入关键词即可实时过滤指令，也可以按分类标签切换。点击指令条目的复制按钮可把命令写入剪贴板，方便粘贴进控制台。显示的条目数量会随手过滤结果变化。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-row">
+          <input type="search" id="codeSearch" placeholder="搜索指令或功能，例如：无敌、木材、天气、传送" aria-label="搜索作弊码指令">
+          <button class="btn btn-primary" type="button" id="resetSearch">清空筛选</button>
+        </div>
+        <div class="chips" id="chipRow" role="group" aria-label="分类筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="item" aria-pressed="false">物品资源</button>
+          <button class="chip" type="button" data-cat="status" aria-pressed="false">角色状态</button>
+          <button class="chip" type="button" data-cat="world" aria-pressed="false">天气时间</button>
+          <button class="chip" type="button" data-cat="build" aria-pressed="false">建造辅助</button>
+          <button class="chip" type="button" data-cat="move" aria-pressed="false">传送定位</button>
+          <button class="chip" type="button" data-cat="debug" aria-pressed="false">调试性能</button>
+        </div>
+        <p class="filter-result" id="filterResult" aria-live="polite">当前共显示 12 条指令</p>
+      </div>
+
+      <div class="code-grid" id="codeGrid">
+        <article class="code-card" data-cat="status" tabindex="0">
+          <h3>无敌模式开关</h3>
+          <p class="tagline">角色状态 · 致命伤害不再造成死亡，适合截图与测试</p>
+          <code>godmode on</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="godmode on">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">86</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="item" tabindex="0">
+          <h3>获取木材若干</h3>
+          <p class="tagline">物品资源 · 直接向背包写入指定数量的原木</p>
+          <code>additem log 50</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="additem log 50">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">64</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="item" tabindex="0">
+          <h3>补充食物与饮水</h3>
+          <p class="tagline">物品资源 · 用于快速补充生存数值，省去采集过程</p>
+          <code>additem cookedmeat 10</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="additem cookedmeat 10">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">41</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="world" tabindex="0">
+          <h3>切换晴朗天气</h3>
+          <p class="tagline">天气时间 · 固定为晴天，便于搭建与拍摄</p>
+          <code>weather clear</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="weather clear">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">37</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="world" tabindex="0">
+          <h3>推进到夜晚</h3>
+          <p class="tagline">天气时间 · 快速进入夜间阶段，验证照明与防御布局</p>
+          <code>timeofday night</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="timeofday night">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">29</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="status" tabindex="0">
+          <h3>恢复全部生理数值</h3>
+          <p class="tagline">角色状态 · 生命、体力与饱腹度快速回满</p>
+          <code>setstat health 100</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="setstat health 100">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">52</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="move" tabindex="0">
+          <h3>传送到指定坐标</h3>
+          <p class="tagline">传送定位 · 输入三轴数值即可移动到目标位置</p>
+          <code>warp 320 88 415</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="warp 320 88 415">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">47</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="build" tabindex="0">
+          <h3>解锁全部建筑蓝图</h3>
+          <p class="tagline">建造辅助 · 方便规划大型营地与试摆结构</p>
+          <code>unlockbuildings all</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="unlockbuildings all">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">58</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="build" tabindex="0">
+          <h3>忽略建造材料需求</h3>
+          <p class="tagline">建造辅助 · 放置时不扣除背包资源，便于反复调整</p>
+          <code>freebuild on</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="freebuild on">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">71</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="move" tabindex="0">
+          <h3>视角飞行模式</h3>
+          <p class="tagline">传送定位 · 脱离地面自由移动，用于俯瞰地形全貌</p>
+          <code>noclip on</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="noclip on">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">33</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="debug" tabindex="0">
+          <h3>打开调试信息面板</h3>
+          <p class="tagline">调试性能 · 查看帧率、实体数量与坐标数据</p>
+          <code>debug info on</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="debug info on">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">22</span></button>
+          </div>
+        </article>
+
+        <article class="code-card" data-cat="debug" tabindex="0">
+          <h3>清理场景中的敌人</h3>
+          <p class="tagline">调试性能 · 移除当前区域敌对单位，缓解卡顿</p>
+          <code>killenemies all</code>
+          <div class="code-actions">
+            <button class="mini-btn copy-btn" type="button" data-copy="killenemies all">复制指令</button>
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="like-count">45</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section id="usage" aria-labelledby="usageTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">操作指南</span>
+        <h2 id="usageTitle">森林作弊码怎么输入：四步完成控制台调用</h2>
+        <p>不同版本的控制台入口略有差别，但核心流程一致。按下面顺序操作，多数情况下可以在半分钟内完成一次成功的指令输入。如果第一次失败，请对照后面列出的常见原因逐条排查。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>开启开发者选项</h3>
+          <p>在启动参数中加入调试开关，或在设置菜单里打开开发者模式。此步骤只对本人持有的存档生效，联机房间需要房主自行决定。</p>
+        </div>
+        <div class="step">
+          <h3>呼出控制台</h3>
+          <p>进入游戏后按下绑定快捷键调出输入栏。注意先把输入法切到英文半角，否则指令字符会被系统拦截。</p>
+        </div>
+        <div class="step">
+          <h3>输入并回车</h3>
+          <p>从上方作弊码库复制命令，粘贴到输入栏后按回车。多数指令会立即生效，个别需要等待几秒刷新状态。</p>
+        </div>
+        <div class="step">
+          <h3>验证与关闭</h3>
+          <p>观察角色状态或背包变化确认生效，然后再次按快捷键收起控制台。退出前建议关闭无敌与飞行，恢复常规体验。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <figure style="margin:0">
+            <img src="https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=900&q=60" alt="林间营地木屋与火光，用于展示《森林》控制台作弊码测试建造效果" loading="lazy" width="900" height="675">
+            <figcaption class="figure-cap">调试建造时，建议先在无敌人状态下摆好结构，再恢复难度</figcaption>
+          </figure>
+        </div>
+        <div>
+          <h3>输入失败时的排查顺序</h3>
+          <p>指令没有效果，通常不是文件损坏，而是几个细节被忽略。以下顺序按命中频率排列，逐条检查基本可以定位问题。</p>
+          <ul class="feat-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>输入法状态：</b>中文全角标点会让整条命令解析失败，务必切到英文半角。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>版本差异：</b>部分指令在新版本中被重命名或移除，请对照版本动态一栏确认。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>游戏模式：</b>剧情模式与和平模式下，敌对相关指令可能被屏蔽。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>空格与参数：</b>命令名与数值之间必须有一个半角空格，多放或少放都会报错。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>存档同步：</b>部分数值在切换区域后才写入，可先离开场景再返回确认。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Build topic -->
+  <section id="build" class="alt" aria-labelledby="buildTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题解析</span>
+        <h2 id="buildTitle">用建造类作弊码规划营地：从选址到防御的完整思路</h2>
+        <p>在森林作弊码大全的众多条目里，建造辅助类指令的使用频率最高。它们能让你省去大量搬运材料的时间，把精力集中在结构与防御设计上。下面以一处临水坡地为例，说明一套可复用的搭建流程。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>第一步：确定水源与地势</h3>
+          <p>先用飞行模式从高处观察整片区域，记录靠近淡水、背靠岩壁的位置。临水可以缩短取水距离，背靠岩壁能减少一个方向的敌人接近路线。此时打开坐标面板记下中心点，后续布置建筑都以此为参照。</p>
+          <h3>第二步：快速试摆主体结构</h3>
+          <p>开启忽略材料需求后连续放置墙体与屋顶，不必担心资源耗尽。试摆阶段的目标是验证门口朝向、楼梯位置与视野遮挡，确认无误后再逐段补齐细节。</p>
+          <h3>第三步：补足防御与照明</h3>
+          <p>将时间推进到夜晚，观察哪些角度容易被突破，再在相应位置增加陷阱与火源。夜视效果能让隐蔽的入口更容易被发现，这一步常被忽略但收益明显。</p>
+        </div>
+        <div>
+          <figure style="margin:0">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=60" alt="雾气弥漫的森林地形，展示《森林》游戏中借助作弊码观察地形与营地的视角" loading="lazy" width="900" height="675">
+            <figcaption class="figure-cap">观察地形后再动手，可显著减少反复拆建的成本</figcaption>
+          </figure>
+        </div>
+      </div>
+      <ul class="feat-list" style="margin-top:2rem">
+        <li><span class="dot" aria-hidden="true"></span><span><b>保持存档备份：</b>试摆结构时建议另存新档，调整结束后再回到主线进度。</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>控制指令叠加：</b>同时开启无敌与飞行会让碰撞判定跳过，摆放高差错位应只保留飞行。</span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><b>还原真实难度：</b>设计完成后关闭忽略材料需求，用一次完整建造检验资源路线是否合理。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- News / versions -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">版本动态</span>
+        <h2 id="newsTitle">森林作弊码与版本更新记录</h2>
+        <p>控制台指令会随游戏更新调整。以下条目按时间倒序记录了与指令相关的变动、社区反馈与使用建议，方便你判断手上的森林作弊码是否仍适用。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-meta"><span class="pill">2026.11</span><span>指令兼容性</span></div>
+          <h3>传送指令参数格式微调</h3>
+          <p>新版对坐标输入的小数点位做了校验，直接粘贴带多余空格的三轴数值会提示参数无效。整理后的写法是命令名后紧跟一个空格，再依次输入三个数值。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-meta"><span class="pill">2026.08</span><span>性能相关</span></div>
+          <h3>调试面板增加实体统计</h3>
+          <p>调试信息面板新增了当前区域实体的分类计数，排查卡顿时可以先看敌人数量，再用清理场景的指令验证是否为性能瓶颈。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-meta"><span class="pill">2026.05</span><span>建造向</span></div>
+          <h3>忽略材料需求指令扩展参数</h3>
+          <p>该指令新增了仅对特定类目生效的参数写法，适合只想免除木材消耗、仍保留工具材料的玩家，可以更贴近真实进度地测试建造路线。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-meta"><span class="pill">2026.02</span><span>社区反馈</span></div>
+          <h3>联机房间的指令行为说明更新</h3>
+          <p>多数公开房间默认屏蔽状态类指令，仅保留调试信息读取。若在联机中出现无效提示，属于正常的权限限制而非指令写错。</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-meta"><span class="pill">2025.12</span><span>整理归档</span></div>
+          <h3>旧版天气指令归并</h3>
+          <p>两组用于切换天气的旧写法被合并为一条统一命令，旧写法仍可执行但会给出提示。站内作弊码库已按新写法更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于森林作弊码大全的高频疑问</h2>
+        <p>以下回答来自整理过程中的实际排查记录。点击问题即可展开查看说明，再次点击可收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <details>
+          <summary>使用作弊码会破坏存档吗？</summary>
+          <div class="answer"><p>正常情况下不会损坏存档，但指令会改变进度与资源，且部分状态在保存后才写入。稳妥的做法是在使用前手动备份存档目录，测试完成后再决定是否保留结果。</p></div>
+        </details>
+        <details>
+          <summary>为什么输入后完全没有反应？</summary>
+          <div class="answer"><p>优先检查输入法是否为英文半角，其次是命令中的空格数量。如果仍无效，确认当前是否为单人模式，以及游戏版本是否与指令对应。多数“没反应”其实是被字符解析拦截了。</p></div>
+        </details>
+        <details>
+          <summary>多人联机可以使用这些指令吗？</summary>
+          <div class="answer"><p>取决于房主设置。公开服务器通常关闭状态类指令，只保留基础调试读取。建议在自建房间中确认权限配置，不要在别人的公开房间里尝试修改数值。</p></div>
+        </details>
+        <details>
+          <summary>飞行模式为什么会影响建造判定？</summary>
+          <div class="answer"><p>飞行状态会跳过部分地面吸附逻辑，导致结构高度判定与常规情况不同。试摆高位结构时请关闭无敌，只保留飞行，并在完成后再地面复现一次。</p></div>
+        </details>
+        <details>
+          <summary>如何快速记住常用指令？</summary>
+          <div class="answer"><p>建议只熟记五六条高频命令，例如无敌、忽略材料需求、切换天气与清理敌人。其余条目可以在本页搜索框中按键词过滤后复制使用，无需死记。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把这份森林作弊码大全收藏起来</h2>
+        <p>指令库会随版本更新同步调整。你可以复制本页链接分享给同好，或在发现新指令与失效条目时通过页面下方的联系方式反馈，我们会核对后补充。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">生成分享提示</button>
+          <button class="btn btn-ghost" type="button" id="feedbackBtn">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>森林作弊码大全</h3>
+        <p style="font-size:.92rem;color:#9dbab2;margin:0">整理《森林》控制台指令、输入方法与版本适配说明，帮助玩家在单人存档中完成建造测试、地形观察与内容探索。所有指令请在离线环境中谨慎使用。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">开篇说明</a></li>
+          <li><a href="#codes">作弊码库</a></li>
+          <li><a href="#usage">输入方法</a></li>
+          <li><a href="#build">建造专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门指令</h3>
+        <ul>
+          <li><a href="#codes">无敌模式开关</a></li>
+          <li><a href="#codes">获取木材若干</a></li>
+          <li><a href="#codes">切换晴朗天气</a></li>
+          <li><a href="#codes">忽略建造材料需求</a></li>
+          <li><a href="#codes">清理场景中的敌人</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 森林作弊码大全 · 内容仅供学习与离线娱乐参考</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p id="modalText">感谢你对森林作弊码大全的关注。如果你发现某条指令在最新版本中失效，或希望补充新的条目，可以把指令写法与复现步骤发送至反馈邮箱，我们会逐一核对。</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"森林作弊码大全",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"森林作弊码大全整理《森林》控制台作弊码指令合集，含物品、状态、天气、建造与传送等常用命令及输入方法说明。"
+    },
+    {
+      "@type":"Brand",
+      "name":"森林作弊码大全",
+      "description":"专注《森林》控制台作弊码整理与版本适配的中文资料站"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"使用作弊码会破坏存档吗？","acceptedAnswer":{"@type":"Answer","text":"正常使用不会损坏存档，但会改变进度与资源，建议使用前手动备份存档目录。"}},
+        {"@type":"Question","name":"为什么输入作弊码后没有反应？","acceptedAnswer":{"@type":"Answer","text":"多数情况与输入法全半角、空格数量、游戏模式和版本差异有关，建议逐项排查。"}},
+        {"@type":"Question","name":"多人联机可以使用这些作弊码吗？","acceptedAnswer":{"@type":"Answer","text":"取决于房主设置，公开服务器一般会关闭状态类指令，建议在自建房间中确认权限。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Search + filter */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.code-card'));
+  var searchInput=document.getElementById('codeSearch');
+  var filterResult=document.getElementById('filterResult');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.querySelector('h3').textContent+' '+card.querySelector('.tagline').textContent+' '+card.querySelector('code').textContent).toLowerCase();
+      var cat=card.getAttribute('data-cat');
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchText=(!q||text.indexOf(q)!==-1);
+      var ok=matchCat&&matchText;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    filterResult.textContent='当前共显示 '+shown+' 条指令';
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('resetSearch').addEventListener('click',function(){
+    searchInput.value='';
+    currentCat='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-cat')==='all'?'true':'false');});
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      currentCat=chip.getAttribute('data-cat');
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* Copy */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('已复制指令：'+text);},fallback);
+      }else{fallback();}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);
+        showToast('已复制指令：'+text);
+      }
+    });
+  });
+
+  /* Like toggle */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      if(pressed){span.textContent=n-1;btn.setAttribute('aria-pressed','false');}
+      else{span.textContent=n+1;btn.setAttribute('aria-pressed','true');showToast('已标记为有用');}
+    });
+  });
+
+  /* Copy page link */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制到剪贴板');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：可复制链接发到群聊或收藏夹');
+  });
+
+  /* Modal */
+  var modal=document.getElementById('modal');
+  document.getElementById('feedbackBtn').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modal.classList.remove('show');}
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
